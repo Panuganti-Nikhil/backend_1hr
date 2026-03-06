@@ -1,0 +1,8 @@
+target/
+*.class
+*.jar
+*.war
+.mvn/
+.DS_Store
+*.log
+src/main/resources/application-local.properties
